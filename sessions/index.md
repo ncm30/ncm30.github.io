@@ -2,37 +2,40 @@
 layout: default
 ---
 
-# Parallel session 
+# Parallel session
 
-After lunch there will be parallel sessions at Akureyri Junior College. 
+After lunch there will be parallel sessions at Akureyri Junior College.
 
-* The *Contributed session* is for talks that do not fit into one of the other sessions. If you wish to give a contributed talk, please send a title and abstract to the Congress Chair at [isf@stae.is](mailto:isf@stae.is) by March 1st 2027.
-* There will be a poster session. If you wish to present a poster, please send title and abstract to the Congress Chair at [isf@stae.is](mailto:isf@stae.is) by March 1st 2027.
+The _Contributed session_ is for talks that do not fit into one of the other sessions.
+There will also be a poster session.
+If you wish to give a contributed talk or if you wish to present a poster,
+please send a title and abstract to the Congress Chair at [isf@stae.is](mailto:isf@stae.is) by March 1st 2027.
 
-  
-## List of sessions 
+## List of sessions
 
-* <b>Advances in multiscale and homogenization methods: From theory to applications</b>: Organized by Carina Bringedal, Tobias Gebäck, Adrian Muntean and Irina Pettersson.
-* <b>Algebraic coding theory</b>: Organized by Johan Vester Dinesen and Matteo Bonini.
-* <b>Algebraic topology</b>:
-* <b>Analysis on symmetric spaces and applications</b>: Organized by Bjorn Birnir, Gestur Ólafsson.
-* <b>Arithmetic spectral theory and mathematical physics</b>: Organized by Pavel Kurasov and Tuomas Sahlsten.
-* <b>Automorphisms of Riemann surfaces and related topics (in Honor to S. Allen Broughton)</b>: Organized by Antonio F. Costa, Milagros Izquierdo and Aaron Wootton.
-* <b>Commutative and combinatorical algebra</b>: Organized by Gunnar Fløystad, Lisa Nicklasson and Peder Thompson.
-* <b>Complex analysis and geometry</b>: Organized by Álfheiður Edda Sigurðardóttir, Håkan Samuelsson Kalm, Jakob Hultgren and Zakarias Sjöström Dyrefelt.
-* <b>Formalisation of mathematics</b>: Organized by Peter LeFanu Lumsdaine, Rasmus Ejlers Møgelberg and Tarmo Uustalu.
-* <b>General relativity and geometric analysis</b>: Organized by Romain Gicquaud, Klaus Kröncke and Anna Sakovich.
-* <b>Geometric aspects of analysis</b>: Organized by Katrin Fässler, Pekka J. Pankka, Toumas Orponen and Villa Suomala.
-* <b>Graphs, algebra and related structures</b>: Organized by Aida Abiad, Arnbjörg Soffía Árnadóttir and Sabrina Lato.
-* <b>Interacting systems and kinetic theory</b>: Organized by Jani Lukkarinen and Sebastian Throm.
-* <b>Malliavin Calculus and Gaussian Analysis</b>: Organized by Wolfgang Bock,	Martin Friesen, Salvador Ortiz Lattore, Giulia Di Nunno,Tommi Sottinen and Lauri Viitasaari.
-* <b>Mathematical logic</b>: Organized by Åsa Hirvonen and Fredrik Engström. 
-* <b>Mathematics of imaging and inverse problems</b>: Organized by Hyvönen Nuutti and Kim Knudsen.
-* <b>Mathematics of quantum theory</b>: Organized by Søren Fournais and Jan Philip Solovej.
-* <b>Number theory</b>: Organized by Andrii Bondarenko and Fabien Pazuki.
-* <b>Numerical methods for partial differential equations</b>: Organized by Antti Hannukainen, Rolf Stenberg and Juha Videman.
-* <b>Partial differential equations</b>: Organized by Didier Pilod and Ulrik Skre Fjordholm.
-* <b>Probability and random structures</b>:Organized by Jakob Björnberg and Sigurður Örn Stefánsson. 
-* <b>Pseudoholomorphic curve invariants and representation theory</b>: Organized by Tobias Ekholm, Martin Herschend, Thomas Kragh and Georgios Dimitroglou Rizell.
-* <b>Representation theory, harmonic analysis, and homogeneous spaces</b>: Organized by Genkai Zhang, Gestur Ólafsson and Jan Frahm.
-* <b><i>Contributed talks</i></b>: 
+- [Contributed talks](contributed-talks)
+- [Advances in multiscale and homogenization methods: From theory to applications](advances-in-multiscale-and-homogenization-methods)
+- [Algebraic coding theory](algebraic-coding-theory)
+- [Algebraic topology](algebraic-topology)
+- [Analysis on symmetric spaces and applications](analysis-on-symmetric-spaces-and-applications)
+- [Arithmetic spectral theory and mathematical physics](arithmetic-spectral-theory-and-mathematical-physics)
+- [Automorphisms of Riemann surfaces and related topics (in Honor to S. Allen Broughton)](automorphisms-of-riemann-surfaces-and-related-topics)
+- [Commutative and combinatorical algebra](commutative-and-combinatorical-algebra)
+- [Complex analysis and geometry](complex-analysis-and-geometry)
+- [Dynamical systems and stability](dynamical-systems-and-stability)
+- [Formalisation of mathematics](formalisation-of-mathematics)
+- [General relativity and geometric analysis](general-relativity-and-geometric-analysis)
+- [Geometric aspects of analysis](geometric-aspects-of-analysis)
+- [Graphs, algebra and related structures](graphs-algebra-and-related-structures)
+- [Interacting systems and kinetic theory](interacting-systems-and-kinetic-theory)
+- [Issues of gender and diversity in mathematics in the Nordic countries](issues-of-gender-and-diversity-in-mathematics-in-the-Nordic-countries)
+- [Malliavin Calculus and Gaussian Analysis](malliavin-calculus-and-gaussian-analysis)
+- [Mathematical logic](mathematical-logic)
+- [Mathematics of imaging and inverse problems](mathematics-of-imaging-and-inverse-problems)
+- [Mathematics of quantum theory](mathematics-of-quantum-theory)
+- [Number theory](number-theory)
+- [Numerical methods for partial differential equations](numerical-methods-for-partial-differential-equations)
+- [Partial differential equations](partial-differential-equations)
+- [Probability and random structures](probability-and-random-structures)
+- [Pseudoholomorphic curve invariants and representation theory](pseudoholomorphic-curve-invariants-and-representation-theory)
+- [Representation theory, harmonic analysis, and homogeneous spaces](representation-theory-harmonic-analysis-and-homogeneous-spaces)
